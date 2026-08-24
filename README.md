@@ -9,7 +9,7 @@ A machine learning-powered backend application built to authenticate bank notes 
 * **Modern Dependency Locking**: Uses a precise `uv.lock` specification tied to Python `>=3.12` across 22 verified core and sub-dependency packages[cite: 8].
 * **Editable Local Module**: Configured as an editable package (`bank-note-authentication` v0.1.0) for rapid local development[cite: 8].
 
-![image_alt][img_url]
+![image_alt][Screenshot 2026-08-25 001348.png]
 
 ### Notebook Analysis & Feature Distributions
 ![Feature Analysis](docs/screenshots/analysis-preview.png)
